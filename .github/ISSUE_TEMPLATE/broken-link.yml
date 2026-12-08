@@ -1,0 +1,14 @@
+name: Broken link | Нерабочая ссылка
+description: Report a link that no longer works
+labels: [broken link]
+body:
+  - type: input
+    id: link
+    attributes:
+      label: Which link? | Какая ссылка?
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: What happens? Is there a new address? | Что происходит? Есть ли новый адрес?

@@ -1,0 +1,10 @@
+# Sites that block automated checkers. Check these by hand from time to time.
+exclude = [
+  "^https://(www\\.)?instagram\\.com",
+  "^https://vk\\.com",
+  "^https://mega\\.nz",
+  "^https://forvo\\.com",
+  "^https://(www\\.)?twirpx\\.com",
+  "^https://open\\.spotify\\.com",
+  "^https://licensebuttons\\.net",
+]

@@ -1,0 +1,17 @@
+name: Suggest a resource | Предложить ресурс
+description: Add a website, course, book, channel or app to the list
+labels: [new resource]
+body:
+  - type: input
+    id: link
+    attributes:
+      label: Link | Ссылка
+    validations:
+      required: true
+  - type: textarea
+    id: about
+    attributes:
+      label: What is it? | Что это?
+      description: One or two lines. Level (beginner, intermediate, advanced), language of instruction, free or paid.
+    validations:
+      required: true

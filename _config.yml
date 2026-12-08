@@ -1,0 +1,4 @@
+title: Awesome Tatar
+description: Resources for learning the Tatar language | Ресурсы для изучения татарского языка
+theme: jekyll-theme-cayman
+exclude: [CHANGELOG.md, lychee.toml]

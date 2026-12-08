@@ -1,0 +1,45 @@
+---
+---
+
+@import "{{ site.theme }}";
+
+/* Colours from the Tatarstan flag */
+$tatar-green: #00843d;
+$tatar-red: #c8102e;
+
+/* Level headings: A, B, C */
+.main-content h2 {
+  color: #fff;
+  background: $tatar-green;
+  font-weight: 700;
+  padding: 0.4em 0.7em;
+  border-radius: 6px;
+  margin-top: 2.5rem;
+}
+
+/* Type headings: Courses, Dictionaries... */
+.main-content h3 {
+  color: $tatar-green;
+  font-weight: 700;
+  border-bottom: 2px solid rgba(0, 132, 61, 0.25);
+  padding-bottom: 0.2em;
+}
+
+/* No bullet points */
+.main-content ul {
+  list-style: none;
+  padding-left: 0;
+}
+.main-content ul li {
+  margin-bottom: 0.8em;
+}
+
+/* Resource names: bold and in colour */
+.main-content li a strong,
+.main-content li strong a {
+  color: $tatar-red;
+  font-weight: 700;
+}
+.main-content li a:hover strong {
+  text-decoration: underline;
+}

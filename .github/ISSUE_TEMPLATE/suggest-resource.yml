@@ -12,6 +12,6 @@ body:
     id: about
     attributes:
       label: What is it? | Что это?
-      description: One or two lines. Level (beginner, intermediate, advanced), language of instruction, free or paid.
+      description: One or two lines. Level (A beginner, B intermediate, C advanced), language of instruction, free or paid.
     validations:
       required: true

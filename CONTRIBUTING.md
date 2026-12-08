@@ -19,15 +19,13 @@ Just write to us on Telegram: [t.me/tatartili](https://t.me/tatartili). Send the
 ## Entry format | Формат записи
 
 ```
-- `LEVEL` [**Name**](https://link) — short description in English | краткое описание по-русски 🦊🦉🦄
+- [**Name**](https://link) — short description in English | краткое описание по-русски 🦊🦄
 ```
 
-- `LEVEL` is `B`, `I`, `A` or a range like `B–I`.
-- Add 🦊 if it works for English speakers, 🦉 if it suits beginners, 🦄 if it is good for kids.
-- Put the entry in the section that fits best. Free resources go before paid ones.
-- One resource per line. Please check that the link works.
+- Put the entry under its level: **A** Beginner, **B** Intermediate or **C** Advanced. Then pick the type heading that fits (Courses, Dictionaries, Video...).
+- Add 🦊 if it works for English speakers and 🦄 if it is good for kids.
+- Free resources go before paid ones. One resource per line. Please check that the link works.
 
-- `LEVEL`: `B` (начальный), `I` (средний), `A` (продвинутый) или диапазон, например `B–I`.
-- 🦊 подходит для англоязычных, 🦉 для начинающих, 🦄 для детей.
-- Добавляйте запись в подходящий раздел. Бесплатные ресурсы идут перед платными.
-- Одна запись на строку. Пожалуйста, проверьте, что ссылка работает.
+- Добавьте запись в свой уровень: **A** начальный, **B** средний или **C** продвинутый, затем в подходящий тип (курсы, словари, видео...).
+- 🦊 подходит для англоязычных, 🦄 для детей.
+- Бесплатные ресурсы идут перед платными. Одна запись на строку. Пожалуйста, проверьте, что ссылка работает.
